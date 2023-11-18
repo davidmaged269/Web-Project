@@ -2,7 +2,7 @@
 
 ## Task 1: Website Design for an International School
 
-- [ ] **Home Page**
+- [x] **Home Page**
   - [x] Create website title and logo
   - [x] Write the vision and mission of the school
   - [x] Add three different images of the school
@@ -30,12 +30,13 @@
     - [ ] Email
     - [ ] Comment section
   - [ ] Add a submit button for the form
+  - [ ] redo the admission form 
 
 - [ ] **Fourth Interior Page**
-  - [ ] Display the school's address and P.O. Box
-  - [ ] Add a map showing the school's location
-  - [ ] List key persons' names, positions, and emails
-  - [ ] Add a section to send a message
+  - [x] Display the school's address and P.O. Box
+  - [x] Add a map showing the school's location
+  - [x] List key persons' names, positions, and emails
+  - [x] Add a section to send a message
 
 ## Task 2: Report Writing
 
