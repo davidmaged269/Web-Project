@@ -3,10 +3,10 @@
 ## Task 1: Website Design for an International School
 
 - [ ] **Home Page**
-  - [ ] Create website title and logo
-  - [ ] Write the vision and mission of the school
-  - [ ] Add three different images of the school
-  - [ ] Add links to other interior pages
+  - [x] Create website title and logo
+  - [] Write the vision and mission of the school
+  - [x] Add three different images of the school
+  - [x] Add links to other interior pages
 
 - [ ] **First Interior Page**
   - [ ] Write a curriculum overview
