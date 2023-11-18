@@ -32,7 +32,7 @@
   - [ ] Add a submit button for the form
   - [ ] redo the admission form 
 
-- [ ] **Fourth Interior Page**
+- [x] **Fourth Interior Page**
   - [x] Display the school's address and P.O. Box
   - [x] Add a map showing the school's location
   - [x] List key persons' names, positions, and emails
