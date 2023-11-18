@@ -4,7 +4,7 @@
 
 - [ ] **Home Page**
   - [x] Create website title and logo
-  - [] Write the vision and mission of the school
+  - [x] Write the vision and mission of the school
   - [x] Add three different images of the school
   - [x] Add links to other interior pages
 
