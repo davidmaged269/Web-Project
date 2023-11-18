@@ -1,4 +1,4 @@
-# Graduation Project To-Do List
+# Project To-Do List
 
 ## Task 1: Website Design for an International School
 
