@@ -79,7 +79,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit2']))
 		die("Connection failed: " . $conn->connect_error);
 	}
 
-	# insert message into the database table name TT284 TMA messages
+	# insert message into the database
 	$sql = "INSERT INTO `TT284 TMA messages` (message) VALUES ('$message')";
 
 	# check if the data was inserted successfully
