@@ -2,11 +2,11 @@
 
 ## Task 1: Website Design for an International School
 
-- [ ] **Home Page**
-  - [ ] Create website title and logo
-  - [ ] Write the vision and mission of the school
-  - [ ] Add three different images of the school
-  - [ ] Add links to other interior pages
+- [x] **Home Page**
+  - [x] Create website title and logo
+  - [x] Write the vision and mission of the school
+  - [x] Add three different images of the school
+  - [x] Add links to other interior pages
 
 - [ ] **First Interior Page**
   - [ ] Write a curriculum overview
@@ -20,22 +20,22 @@
   - [ ] Detail the Outstanding Scholarship Program
   - [ ] Detail the Special Cases Fund Program
 
-- [ ] **Third Interior Page**
-  - [ ] Create an online admission form with fields for:
-    - [ ] Student name
-    - [ ] Gender
-    - [ ] Date of Birth
-    - [ ] Grade
-    - [ ] Contact number
-    - [ ] Email
-    - [ ] Comment section
-  - [ ] Add a submit button for the form
+- [x] **Third Interior Page**
+  - [x] Create an online admission form with fields for:
+    - [x] Student name
+    - [x] Gender
+    - [x] Date of Birth
+    - [x] Grade
+    - [x] Contact number
+    - [x] Email
+    - [x] Comment section
+  - [x] Add a submit button for the form
 
-- [ ] **Fourth Interior Page**
-  - [ ] Display the school's address and P.O. Box
-  - [ ] Add a map showing the school's location
-  - [ ] List key persons' names, positions, and emails
-  - [ ] Add a section to send a message
+- [x] **Fourth Interior Page**
+  - [x] Display the school's address and P.O. Box
+  - [x] Add a map showing the school's location
+  - [x] List key persons' names, positions, and emails
+  - [x] Add a section to send a message
 
 ## Task 2: Report Writing
 
