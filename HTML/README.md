@@ -8,11 +8,11 @@
   - [x] Add three different images of the school
   - [x] Add links to other interior pages
 
-- [ ] **First Interior Page**
-  - [ ] Write a curriculum overview
-  - [ ] Add a section for announcements
-  - [ ] Add a section for news and events
-  - [ ] Display the academic year calendar
+- [x] **First Interior Page**
+  - [x] Write a curriculum overview
+  - [x] Add a section for announcements
+  - [x] Add a section for news and events
+  - [x] Display the academic year calendar
 
 - [ ] **Second Interior Page**
   - [ ] Display the fees information
