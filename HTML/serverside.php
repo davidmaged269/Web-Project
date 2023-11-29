@@ -16,6 +16,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit']))
 		$comments = $_POST['comments'];
 		$gender = $_POST['gender'];
 
+		// check if the name field contains numbers or special characters
+		if (!preg_match("/^[a-zA-Z ]*$/",$name))
+		{
+			echo "Only letters and white space allowed in the name field";
+		}
+		
+
 		// check if the fields are empty
 		if (empty($name) || empty($dob) || empty($grade) || empty($num) || empty($email) || empty($comments) || empty($gender))
 		{
@@ -38,7 +45,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit']))
 			die("Connection failed: " . $conn->connect_error);
 		}
 
-		# insert data into the database table name TT284 TMA registration
+		# insert data into the database table TT284 TMA registration
 		$sql = "INSERT INTO `TT284 TMA registration` (name, gender, dob, grade, num, comments, email) VALUES ('$name', '$gender', '$dob', '$grade', '$num', '$comments', '$email')";
 
 		# check if the data was inserted successfully
