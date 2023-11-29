@@ -38,8 +38,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit']))
 			die("Connection failed: " . $conn->connect_error);
 		}
 
-		# insert data into the database
-		$sql = "INSERT INTO `registration` (name, gender, dob, grade, num, comments, email) VALUES ('$name', '$gender', '$dob', '$grade', '$num', '$comments', '$email')";
+		# insert data into the database table name TT284 TMA registration
+		$sql = "INSERT INTO `TT284 TMA registration` (name, gender, dob, grade, num, comments, email) VALUES ('$name', '$gender', '$dob', '$grade', '$num', '$comments', '$email')";
 
 		# check if the data was inserted successfully
 		if ($conn->query($sql) === TRUE) {
@@ -79,8 +79,8 @@ if($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit2']))
 		die("Connection failed: " . $conn->connect_error);
 	}
 
-	# insert message into the database
-	$sql = "INSERT INTO messages (message) VALUES ('$message')";
+	# insert message into the database table name TT284 TMA messages
+	$sql = "INSERT INTO `TT284 TMA messages` (message) VALUES ('$message')";
 
 	# check if the data was inserted successfully
 	if ($conn->query($sql) === TRUE) {
