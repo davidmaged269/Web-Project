@@ -38,7 +38,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit']))
 			die("Connection failed: " . $conn->connect_error);
 		}
 
-		# insert data into the database table name TT284 TMA registration
+		# insert data into the database table TT284 TMA registration
 		$sql = "INSERT INTO `TT284 TMA registration` (name, gender, dob, grade, num, comments, email) VALUES ('$name', '$gender', '$dob', '$grade', '$num', '$comments', '$email')";
 
 		# check if the data was inserted successfully
