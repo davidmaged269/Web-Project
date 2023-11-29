@@ -4,8 +4,6 @@ ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
 error_reporting(E_ALL);
 
-echo "Hello World!";
-
 // get all the values from the registration form 
 // check if server method is post and data is set
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit']))
@@ -25,7 +23,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit']))
 		}
 		else
 		{
-			echo "Thank you for registering!";
+			echo "Thank you for registering!<br>";
 		}
 
 		# make connection to the database
@@ -41,7 +39,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit']))
 		}
 
 		# insert data into the database
-		$sql = "INSERT INTO `registeration` ('name', 'gender', 'dob', 'grade', 'num', 'comments', 'email') VALUES ('$name', '$gender', '$dob', '$grade', '$num', '$comments', '$email')";
+		$sql = "INSERT INTO `registration` (name, gender, dob, grade, num, comments, email) VALUES ('$name', '$gender', '$dob', '$grade', '$num', '$comments', '$email')";
 
 		# check if the data was inserted successfully
 		if ($conn->query($sql) === TRUE) {
@@ -66,7 +64,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit2']))
 	}
 	else
 	{
-		echo "Thank you for your message!";
+		echo "Thank you for your message!<br>";
 	}
 
 	# make connection to the database
